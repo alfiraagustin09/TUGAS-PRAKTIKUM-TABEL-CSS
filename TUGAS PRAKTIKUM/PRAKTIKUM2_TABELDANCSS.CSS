@@ -1,0 +1,29 @@
+p {
+    color: red;
+    text-align: center;
+    text-shadow: black 0.1em 0.1em 0.2em
+
+}
+
+table {
+    border-collapse: collapse;
+    width:100%;
+}
+
+th, td {
+    padding: 8px;
+    text-align: left;
+
+}
+
+tr:nth-child(even) {
+    background-color: #7FFFD4;
+}
+
+th {
+    background-color: #0a7240;
+    color: white;
+}
+td:hover {
+    background-color: rgb(255, 0, 0);
+}
